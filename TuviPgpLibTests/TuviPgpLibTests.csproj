@@ -33,7 +33,7 @@
     <!--  Update transitive packages containing known high severity vulnerabilities here.  -->
 
 	 <!-- From The `MimeKit` package -->
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.0" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup>
